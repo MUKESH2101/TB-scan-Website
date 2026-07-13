@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+app/models/weights/*.pt
+!app/models/weights/README.txt
